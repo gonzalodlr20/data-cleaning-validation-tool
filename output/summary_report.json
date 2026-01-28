@@ -1,0 +1,23 @@
+{
+    "total_rows": 9,
+    "valid_rows": 3,
+    "error_rows": 6,
+    "error_rate_percent": 66.6,
+    "top_error_codes": {
+        "INVALID_DATE": 3,
+        "EMPTY_QUANTITY": 2,
+        "EMPTY_PRODUCT": 1,
+        "NEGATIVE_PRICE": 1,
+        "INVALID_PRICE": 1
+    }
+}
+
+Project Summary
+The dataset was reviewed, cleaned, and standardized to ensure accuracy, consistency, and analysis-readiness.
+All validations were performed following predefined data quality rules, including format checks, value constraints, and consistency validations across fields.
+The process was fully automated using Python, ensuring repeatability and transparency.
+Rows containing invalid or ambiguous data were flagged and excluded from the final clean dataset.
+Outcome
+Clean and structured dataset ready for analysis or database ingestion
+Clear separation between valid and invalid records
+Detailed error breakdown for auditing and review

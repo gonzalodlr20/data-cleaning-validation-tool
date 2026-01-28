@@ -1,0 +1,13 @@
+{
+    "total_rows": 10,
+    "valid_rows": 3,
+    "error_rows": 7,
+    "error_rate_percent": 70.0,
+    "top_error_codes": {
+        "INVALID_DATE": 3,
+        "EMPTY_QUANTITY": 2,
+        "EMPTY_PRODUCT": 1,
+        "NEGATIVE_PRICE": 1,
+        "INVALID_PRICE": 1
+    }
+}
